@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-11 23:36:47 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:grove": "2026-01-11 23:36:48 +0300",
+      "minecraft:forest": "2026-01-11 23:37:09 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}
